@@ -105,3 +105,59 @@ The objective of this lab is to design, train, fine-tune, and compare multiple D
 
 ## Synthesis
 This lab provided hands-on experience implementing the evolution of Computer Vision in PyTorch on GPU: from classic **Convolutional Neural Networks (LeNet-style)** and deep ImageNet backbones (**AlexNet, VGG16**) to two-stage object detectors (**Faster R-CNN**) and modern attention-based **Vision Transformers (ViT)**.
+
+---
+---
+# Deep Learning Lab 3 – Arabic NLP
+
+## Overview
+
+This project was developed as part of the Deep Learning module at the Faculty of Sciences and Techniques of Tangier.
+
+The objective is to explore sequence models and Transformer architectures for Arabic Natural Language Processing using PyTorch.
+
+## Part 1 – Arabic Text Classification
+
+The selected topic is cybersecurity. Arabic texts were collected using BeautifulSoup and associated with relevance scores ranging from 0 to 10.
+
+The preprocessing pipeline includes:
+
+- Arabic text cleaning and normalization
+- Tokenization
+- Stop-word removal
+- Stemming and lemmatization
+- Score discretization
+- Vocabulary construction and numerical encoding
+
+Four neural network architectures were implemented:
+
+- Recurrent Neural Network (RNN)
+- Bidirectional RNN
+- Gated Recurrent Unit (GRU)
+- Long Short-Term Memory (LSTM)
+
+Different hyperparameter configurations were evaluated using validation macro F1-score.
+
+The models were compared using accuracy, precision, recall, F1-score and confusion matrices.
+
+## Part 2 – Text Generation
+
+A pre-trained Arabic GPT-2 model was fine-tuned on cybersecurity-related texts to generate Arabic paragraphs from given sentences.
+
+The language model was evaluated using loss, perplexity and an illustrative BLEU score.
+
+## Technologies
+
+Python, PyTorch, BeautifulSoup, NLTK, Stanza, Hugging Face Transformers, Scikit-learn, Pandas, Matplotlib and Google Colab.
+
+## Results
+
+The experimental results, performance comparisons and generated paragraphs are available in the notebook and the results directory.
+
+## Execution
+
+Open the notebook in Google Colab, enable a GPU runtime, install the required dependencies and execute the cells sequentially.
+
+## Conclusion
+
+This lab provides practical experience with Arabic NLP preprocessing, recurrent neural networks, hyperparameter tuning, transfer learning and Transformer-based text generation.
